@@ -19,16 +19,17 @@ Through NOIRÉL I also make two 3D video series. Sejengkal turns real places int
 
 I study Information Systems at Universitas Terbuka, and I speak Indonesian, English and some German.
 
-## Work you can open
+## What I'm building
 
-| Project | What it is | Built with | Links |
+| Project | What it is | Built with | Link |
 | :-- | :-- | :-- | :-- |
-| **NOIRÉL Store** | Shop for Discord server setups and custom bots | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=dark"><img src="https://skillicons.dev/icons?i=ts,nextjs&theme=light" height="24" alt="TypeScript, Next.js"></picture> | [Live](https://store.noirel.site) |
-| **Norden Finance** | Personal finance with budgets and receipt capture | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Cpostgres&theme=dark"><img src="https://skillicons.dev/icons?i=ts,nextjs,postgres&theme=light" height="24" alt="TypeScript, Next.js, PostgreSQL"></picture> | [Live](https://www.nordenfinance.site) · [Code](https://github.com/overhaulpxl/norden-finance) |
-| **Aeralis** | Website and Discord bot for the Aeralis community | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpython&theme=dark"><img src="https://skillicons.dev/icons?i=ts,python&theme=light" height="24" alt="TypeScript, Python"></picture> | [Live](https://aeralis.site) |
-| **Way 2 Eternal Bot** | Discord bot with an economy, RPG and trade handling | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cpostgres&theme=dark"><img src="https://skillicons.dev/icons?i=python,postgres&theme=light" height="24" alt="Python, PostgreSQL"></picture> | [Code](https://github.com/overhaulpxl/w2ebot) |
-| **B1 Prüfung** | Practice exams for the Goethe-Zertifikat B1 in German | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Chtml%2Ccss&theme=dark"><img src="https://skillicons.dev/icons?i=js,html,css&theme=light" height="24" alt="JavaScript, HTML, CSS"></picture> | [Live](https://b1-prufung-web.vercel.app) · [Code](https://github.com/overhaulpxl/b1-prufung-web) |
-| **Mandalawangi Outbound** | Site for an outbound and camping business | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=dark"><img src="https://skillicons.dev/icons?i=ts,nextjs&theme=light" height="24" alt="TypeScript, Next.js"></picture> | [Live](https://mandalawangioutbound.com) |
+| **NOIRÉL** | Site of the collective I founded | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=light" height="24" alt="TypeScript, Next.js"></picture> | [Visit](https://noirel.site) |
+| **NOIRÉL Store** | Shop for Discord server setups and custom bots | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=light" height="24" alt="TypeScript, Next.js"></picture> | [Visit](https://store.noirel.site) |
+| **Blackroom Protocol** | Co-op horror game on Roblox for up to four players, in alpha | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=lua%2Crobloxstudio%2Cblender&theme=dark"><img src="https://skillicons.dev/icons?i=lua%2Crobloxstudio%2Cblender&theme=light" height="24" alt="Lua, Roblox Studio, Blender"></picture> | [Play](https://www.roblox.com/games/72770170224779) |
+| **Aeralis** | Website and Discord bot for the Aeralis community | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Cpython&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Cnextjs%2Cpython&theme=light" height="24" alt="TypeScript, Next.js, Python"></picture> | [Visit](https://aeralis.site) |
+| **Aeralis Orbit** | The Aeralis Discord game, playable in the browser | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=light" height="24" alt="TypeScript, Next.js"></picture> | [Play](https://play.aeralis.site) |
+| **Sejengkal** | One-minute videos of Indonesian places as 3D miniatures | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cthreejs&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Creact%2Cthreejs&theme=light" height="24" alt="TypeScript, React, three.js"></picture> | [Watch](https://www.youtube.com/@sejengkalid) |
+| **Syscall** | One-minute 3D videos that take technology apart | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cthreejs&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Creact%2Cthreejs&theme=light" height="24" alt="TypeScript, React, three.js"></picture> | [Watch](https://www.youtube.com/@syscalltech) |
 
 ## Tools and technologies
 
