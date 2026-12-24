@@ -1,102 +1,80 @@
-<h1 align="center">Zaidaan Z</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/zaidaan-dark.svg">
+  <img src="assets/zaidaan-light.svg" alt="Zaidaan" width="100%">
+</picture>
+
+**Founder of [NOIRÉL](https://noirel.site)**, an independent collective that builds software, automation and design systems.
+
+<p>
+  <a href="https://zaidaan.my.id"><img src="https://img.shields.io/badge/zaidaan.my.id-161b22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="zaidaan.my.id"></a>
+  <a href="https://noirel.site"><img src="https://img.shields.io/badge/noirel.site-161b22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="noirel.site"></a>
+  <a href="https://www.fiverr.com/ilyzaidaan"><img src="https://img.shields.io/badge/Hire%20me-161b22?style=for-the-badge&logoSize=auto&logo=fiverr&logoColor=1DBF73" alt="Hire me on Fiverr"></a>
+</p>
+
+## About me
+
+I'm Zaidaan, a developer from Cianjur, Indonesia. I trained in computer and network engineering, and now I build what runs on top of it: web apps, Discord bots and automation, mostly in TypeScript and Python.
+
+Through NOIRÉL I also make two 3D video series. Sejengkal turns real places into miniatures, and Syscall explains how technology works.
+
+I study Information Systems at Universitas Terbuka, and I speak Indonesian, English and some German.
+
+## Work you can open
+
+| Project | What it is | Built with | Links |
+| :-- | :-- | :-- | :-- |
+| **NOIRÉL Store** | Shop for Discord server setups and custom bots | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=dark"><img src="https://skillicons.dev/icons?i=ts,nextjs&theme=light" height="24" alt="TypeScript, Next.js"></picture> | [Live](https://store.noirel.site) |
+| **Norden Finance** | Personal finance with budgets and receipt capture | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Cpostgres&theme=dark"><img src="https://skillicons.dev/icons?i=ts,nextjs,postgres&theme=light" height="24" alt="TypeScript, Next.js, PostgreSQL"></picture> | [Live](https://www.nordenfinance.site) · [Code](https://github.com/overhaulpxl/norden-finance) |
+| **Aeralis** | Website and Discord bot for the Aeralis community | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpython&theme=dark"><img src="https://skillicons.dev/icons?i=ts,python&theme=light" height="24" alt="TypeScript, Python"></picture> | [Live](https://aeralis.site) |
+| **Way 2 Eternal Bot** | Discord bot with an economy, RPG and trade handling | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cpostgres&theme=dark"><img src="https://skillicons.dev/icons?i=python,postgres&theme=light" height="24" alt="Python, PostgreSQL"></picture> | [Code](https://github.com/overhaulpxl/w2ebot) |
+| **B1 Prüfung** | Practice exams for the Goethe-Zertifikat B1 in German | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Chtml%2Ccss&theme=dark"><img src="https://skillicons.dev/icons?i=js,html,css&theme=light" height="24" alt="JavaScript, HTML, CSS"></picture> | [Live](https://b1-prufung-web.vercel.app) · [Code](https://github.com/overhaulpxl/b1-prufung-web) |
+| **Mandalawangi Outbound** | Site for an outbound and camping business | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs&theme=dark"><img src="https://skillicons.dev/icons?i=ts,nextjs&theme=light" height="24" alt="TypeScript, Next.js"></picture> | [Live](https://mandalawangioutbound.com) |
+
+## Tools and technologies
+
+<table>
+<tr>
+  <td><strong>Web</strong></td>
+  <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Chtml%2Ccss&theme=dark"><img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Chtml%2Ccss&theme=light" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS"></picture></td>
+</tr>
+<tr>
+  <td><strong>Bots and backend</strong></td>
+  <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cnodejs%2Cdiscordjs%2Cdiscordbots%2Cfastapi&theme=dark"><img src="https://skillicons.dev/icons?i=python%2Cnodejs%2Cdiscordjs%2Cdiscordbots%2Cfastapi&theme=light" alt="Python, Node.js, discord.js, Discord bots, FastAPI"></picture></td>
+</tr>
+<tr>
+  <td><strong>Data</strong></td>
+  <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cprisma%2Credis%2Csqlite%2Cfirebase&theme=dark"><img src="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cprisma%2Credis%2Csqlite%2Cfirebase&theme=light" alt="PostgreSQL, Supabase, Prisma, Redis, SQLite, Firebase"></picture></td>
+</tr>
+<tr>
+  <td><strong>Games, 3D and video</strong></td>
+  <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=lua%2Crobloxstudio%2Cthreejs%2Cblender%2Cae%2Cps&theme=dark"><img src="https://skillicons.dev/icons?i=lua%2Crobloxstudio%2Cthreejs%2Cblender%2Cae%2Cps&theme=light" alt="Lua, Roblox Studio, three.js, Blender, After Effects, Photoshop"></picture></td>
+</tr>
+<tr>
+  <td><strong>Shipping</strong></td>
+  <td><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Clinux%2Ccloudflare%2Cvercel%2Cgit%2Cgithub%2Cgithubactions%2Cvitest%2Cvscode&theme=dark"><img src="https://skillicons.dev/icons?i=docker%2Clinux%2Ccloudflare%2Cvercel%2Cgit%2Cgithub%2Cgithubactions%2Cvitest%2Cvscode&theme=light" alt="Docker, Linux, Cloudflare, Vercel, Git, GitHub, GitHub Actions, Vitest, VS Code"></picture></td>
+</tr>
+</table>
+
+## GitHub overview
 
 <p align="center">
-  <strong>Developer · Automation Enthusiast · IT & Network Engineering</strong>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=overhaulpxl&disable_animations=true&hide_border=true&background=00000000&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&currStreakNum=f0f6fc&sideNums=f0f6fc&sideLabels=f0f6fc&dates=9198a1&stroke=9198a1">
+    <img src="https://streak-stats.demolab.com?user=overhaulpxl&disable_animations=true&hide_border=true&background=00000000&ring=0969da&fire=0969da&currStreakLabel=0969da&currStreakNum=1f2328&sideNums=1f2328&sideLabels=1f2328&dates=59636e&stroke=59636e" alt="GitHub contribution streak">
+  </picture>
 </p>
 
 <p align="center">
-  Building useful things, experimenting with technology, and turning ideas into real projects.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=overhaulpxl&disable_animations=true&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=f0f6fc&text_color=9198a1&card_width=420">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=overhaulpxl&disable_animations=true&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=59636e&card_width=420" alt="Most used languages in public repositories">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://zaidaan.my.id">
-    <img src="https://img.shields.io/badge/PORTFOLIO-zaidaan.my.id-161b22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>
-  <a href="https://github.com/overhaulpxl">
-    <img src="https://img.shields.io/badge/GITHUB-overhaulpxl-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=overhaulpxl&style=for-the-badge&color=161b22&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
----
+## Work with me
 
-<h3 align="center">About Me</h3>
-
-<p align="center">
-  Hey! I'm Zaidaan. I enjoy building web apps, Discord bots, automation tools, and digital products. I like exploring new technologies and making projects that are useful, practical, and fun to build.
-</p>
-
-<h3 align="center">What I Build</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-1f6feb?style=for-the-badge" alt="Web Development">
-  <img src="https://img.shields.io/badge/DISCORD%20BOTS-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Bots">
-  <img src="https://img.shields.io/badge/AUTOMATION-238636?style=for-the-badge" alt="Automation">
-  <img src="https://img.shields.io/badge/FINANCE%20TOOLS-8250df?style=for-the-badge" alt="Finance Tools">
-  <img src="https://img.shields.io/badge/SECURE%20COMMERCE-bc4c00?style=for-the-badge" alt="Secure Commerce">
-</p>
-
----
-
-<h3 align="center">Featured Projects</h3>
-
-<p align="center">
-  <a href="https://github.com/overhaulpxl/norden">
-    <img src="https://img.shields.io/badge/NORDEN%20FINANCE-Explore%20Project-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Norden Finance">
-  </a>
-  <a href="https://github.com/overhaulpxl/norden">
-    <img src="https://img.shields.io/badge/NORDEN%20SECURE%20COMMERCE-Explore%20Project-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Norden Secure Commerce">
-  </a>
-</p>
-
-<p align="center">
-  <em>Norden ecosystem — finance-focused tooling and secure commerce concepts.</em>
-</p>
-
-<p align="center">
-  <a href="https://github.com/overhaulpxl/w2ebot">
-    <img src="https://img.shields.io/badge/W2E%20BOT-Explore%20Repository-161b22?style=for-the-badge&logo=github&logoColor=white" alt="W2E Bot">
-  </a>
-  <a href="https://github.com/overhaulpxl/b1-prufung-web">
-    <img src="https://img.shields.io/badge/B1%20PRÜFUNG%20SIMULATION-Explore%20Repository-161b22?style=for-the-badge&logo=github&logoColor=white" alt="B1 Prüfung Simulation">
-  </a>
-</p>
-
-<p align="center">
-  <em>W2E Bot — community bot and automation project · B1 Prüfung — German B1 exam practice web app.</em>
-</p>
-
-<p align="center">
-  <a href="https://github.com/overhaulpxl?tab=repositories">
-    <img src="https://img.shields.io/badge/AERALIS%20BOT-More%20on%20GitHub-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Aeralis Bot">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/overhaulpxl?tab=repositories">Explore all repositories →</a>
-</p>
-
----
-
-<h3 align="center">Tools & Technologies</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,fastapi,postgres,redis,sqlite,docker,git,github,vscode,linux" alt="Tools and technologies">
-</p>
-
----
-
-<h3 align="center">GitHub Overview</h3>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=overhaulpxl&theme=transparent&hide_border=true" alt="GitHub contribution streak">
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=overhaulpxl&style=flat&color=grey&label=PROFILE%20VIEWS" alt="Profile views">
-</p>
-
----
-
-<p align="center">
-  <em>Building quietly. Improving consistently.</em>
-</p>
+Need a website, a Discord bot or a repeated task automated? Tell me what it should do through [Fiverr](https://www.fiverr.com/ilyzaidaan) or [noirel.site](https://noirel.site).
